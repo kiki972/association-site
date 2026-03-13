@@ -1,0 +1,91 @@
+.join-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.join-info h2 {
+  color: var(--primary-dark);
+  margin-bottom: 30px;
+}
+
+.benefits-list {
+  list-style: none;
+  margin-bottom: 40px;
+}
+
+.benefits-list li {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+}
+
+.membership-types h3 {
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+.membership-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--primary);
+}
+
+.membership-card h4 {
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.membership-card p {
+  color: var(--text-light);
+}
+
+.join-form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.join-form h2 {
+  color: var(--primary-dark);
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .join-grid {
+    grid-template-columns: 1fr;
+  }
+}

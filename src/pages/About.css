@@ -1,0 +1,64 @@
+.page-header {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.page-header p {
+  font-size: 1.2rem;
+}
+
+.history-content {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.history-content p {
+  margin-bottom: 20px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.team-card {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.team-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.team-card h3 {
+  color: var(--primary-dark);
+  margin-bottom: 10px;
+}
+
+.team-card p {
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
